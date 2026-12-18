@@ -1,0 +1,11 @@
+{
+  "manifest": 3,
+  "id": "home-button",
+  "name": "Home Button",
+  "version": "1.0.1",
+  "description": "A Home button at the bottom of the sidebar that takes the current tab to Ardia's new tab page.",
+  "capabilities": { "chrome": true, "tabs": true, "browser": true },
+  "contributes": {
+    "slots": [{ "slot": "sidebar.footer", "mode": "append", "view": "home.tsx" }]
+  }
+}
