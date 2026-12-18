@@ -4,6 +4,8 @@ Adds a **Home** button to the bottom of Ardia's sidebar. Clicking it closes the 
 
 Written for Ardia 0.2.51 on macOS.
 
+**[See what changed in 1.2.0](https://y59su8nbp4ly.postplan.dev)**: before and after, timings and what has been tested.
+
 ## Install
 
 From the root of this repo:
