@@ -4,4 +4,4 @@ Personal plugins for the [Ardia](https://github.com/ardia-browser/ardia) browser
 
 | Plugin | What it does |
 | --- | --- |
-| [home-button](home-button) | Adds a Home button to the sidebar that takes the current tab to Ardia's new tab page. |
+| [home-button](home-button) | Adds a Home button to the sidebar that replaces the current tab with a real new tab. |
